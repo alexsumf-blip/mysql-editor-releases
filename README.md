@@ -61,3 +61,6 @@
 Новые версии выходят на странице [Releases](https://github.com/alexsumf-blip/mysql-editor-releases/releases). Чтобы получать уведомления, нажмите вверху **Watch → Custom → Releases**.
 
 На Android обновляться удобно через [Obtainium](https://github.com/ImranR98/Obtainium): добавьте в него ссылку на этот репозиторий.
+
+## Сайт
+[Сайт с обсуждением](https://diy-app.org/app.php?id=mysql)

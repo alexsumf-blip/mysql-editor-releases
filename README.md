@@ -91,4 +91,4 @@
 
 ## Сайт
 
-[Сайт с обсуждением](https://diy-app.org/app.php?id=mysql)
+[Сайт с обсуждением](https://diy-app.org/mysql)
